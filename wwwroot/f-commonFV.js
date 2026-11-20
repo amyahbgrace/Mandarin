@@ -1,0 +1,16 @@
+const words = [
+    { chinese: '苹果', pinyin: 'píngguǒ', english: 'apple' },
+    { chinese: '香蕉', pinyin: 'xiāngjiāo', english: 'banana' },
+    { chinese: '葡萄', pinyin: 'pútao', english: 'grape' },
+    { chinese: '草莓', pinyin: 'cǎoméi', english: 'strawberry' },
+    { chinese: '橙子', pinyin: 'chéngzi', english: 'orange' },
+    { chinese: '西瓜', pinyin: 'xī guā', english: 'watermelon' },
+    { chinese: '香蕉', pinyin: 'xiāng jiāo', english: 'banana' },
+    { chinese: '菠萝', pinyin: 'bō luó', english: 'pineapple' },
+    { chinese: '西红柿', pinyin: 'xī hóng shì', english: 'tomato' },
+    { chinese: '胡萝卜', pinyin: 'hú luó bo', english: 'carrot' },
+    { chinese: '土豆', pinyin: 'tǔ dòu', english: 'potato' },
+    { chinese: '洋葱', pinyin: 'yáng cōng', english: 'onion' },
+    { chinese: '西兰花', pinyin: 'xī lán huā', english: 'broccoli' },
+    { chinese: '黄瓜', pinyin: 'huáng guā', english: 'cucumber' },
+]

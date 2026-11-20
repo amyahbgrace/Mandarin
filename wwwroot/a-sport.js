@@ -1,0 +1,16 @@
+const words = [
+    { chinese: '打篮球', pinyin: 'dǎ lán qiú', english: 'play basketball' },
+    { chinese: '打排球', pinyin: 'dǎ pái qiú', english: 'play volleyball' },
+    { chinese: '打棒球', pinyin: 'dǎ bàng qiú', english: 'play baseball' },
+    { chinese: '打羽毛球', pinyin: 'dǎ yǔ máo qiú', english: 'play badminton' },
+    { chinese: '踢足球', pinyin: 'tī zú qiú', english: 'play soccer' },
+    { chinese: '骑自行车', pinyin: 'qí zì xíng chē', english: 'ride a bike' },
+    { chinese: '滑雪', pinyin: 'huá xuě', english: 'skiing' },
+    { chinese: '滑冰', pinyin: 'huá bīng', english: 'ice skating' },
+    { chinese: '跑步', pinyin: 'pǎo bù', english: 'running' },
+    { chinese: '拳击', pinyin: 'quán jī', english: 'boxing' },
+    { chinese: '瑜伽', pinyin: 'yú jiā', english: 'yoga' },
+    { chinese: '唱歌', pinyin: 'chànggē', english: 'sing' },
+    { chinese: '跳舞', pinyin: 'tiàowǔ', english: 'dance' },
+    { chinese: '游泳', pinyin: 'yóuyǒng', english: 'swim' },
+]

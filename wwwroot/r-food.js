@@ -1,0 +1,25 @@
+const words = [
+    { chinese: '主食', pinyin: 'zhǔshí', english: 'staple food' },
+    { chinese: '食材', pinyin: 'shícái', english: 'ingredients' },
+    { chinese: '菜单', pinyin: 'càidān', english: 'menu' },
+    { chinese: '筷子', pinyin: 'kuàizi', english: 'chopsticks' },
+    { chinese: '餐巾纸', pinyin: 'cānjīnzhǐ', english: 'napkins' },
+    { chinese: '干杯', pinyin: 'gānbēi', english: 'cheers!' },
+    { chinese: '现金', pinyin: 'xiànjīn', english: 'cash' },
+    { chinese: '小费', pinyin: 'xiǎofèi', english: 'tip' },
+    { chinese: '打包盒', pinyin: 'dǎbāohé', english: 'takeaway box' },
+    { chinese: '服务员', pinyin: 'fúwùyuán', english: 'waiter' },
+    { chinese: '特色菜', pinyin: 'tèsè cài', english: 'signature dish' },
+    { chinese: '点', pinyin: 'diǎn', english: 'order food' },
+    { chinese: '微辣', pinyin: 'wēi là', english: 'mildly spicy' },
+    { chinese: '不辣', pinyin: 'bú là', english: 'not spicy' },
+    { chinese: '香', pinyin: 'xiāng', english: 'fragrant / smells good' },
+    { chinese: '买单', pinyin: 'mǎidān', english: 'pay the bill' },
+    { chinese: '打包', pinyin: 'dǎbāo', english: 'pack to go' },
+    { chinese: '辣', pinyin: 'là', english: 'spicy' },
+    { chinese: '不辣', pinyin: 'bú là', english: 'not spicy' },
+    { chinese: '非常辣', pinyin: 'fēicháng là', english: 'very spicy' },
+    { chinese: '有一点辣', pinyin: 'yǒu yìdiǎn là', english: 'a little spicy' },
+
+
+]
